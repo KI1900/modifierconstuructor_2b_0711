@@ -1,5 +1,5 @@
-package tes;   
-   
+
+
 public class Produk {
         private String nama;
         protected double harga;
@@ -26,9 +26,16 @@ public class Produk {
         public void setHarga(double harga) {
             this.harga = harga;
         }
+        public void kurangistok(int jumlah) {
+            if (jumlah > stok) {
+                System.out.println("Stok tidak cukup untuk mengurangi " + jumlah + " produk.");
+            } else {
+            stok = stok - jumlah;
+            }
+        }
 
 
-        public void tampilkanInfo() {
+        public void tampilkaninfo() {
             System.out.println("Nama Produk: " + nama);
             System.out.println("Harga: " + harga);
             System.out.println("Stok: " + stok);
@@ -36,3 +43,4 @@ public class Produk {
 
         }
 }
+//modifierconstuructor_2b_711
